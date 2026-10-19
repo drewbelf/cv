@@ -268,6 +268,12 @@ Invited talk. "A Tree Imitates God by Being a Tree." Evensong Reflection. Loyola
 ### to the discipline
 
 `2026–`
+**Co-chair**. Academic Program and Assessment Committee. 2027 Association of Franciscan Colleges and Universities Symposium. St. Bonaventure University.
+
+`2026–`
+**Committee member**. Steering Committee. 2027 Association of Franciscan Colleges and Universities Symposium. St. Bonaventure University.
+
+`2026–`
 **Committee member**. Historical Theology Topic Steering Committee. Catholic Theological Society of America.
 
 `2022–`
