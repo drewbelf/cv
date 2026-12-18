@@ -194,6 +194,9 @@ Invited talk. "A Tree Imitates God by Being a Tree." Evensong Reflection. Loyola
 
 ### to SBU, ongoing
 
+`2026–`
+**Committee member representing Arts & Sciences faculty**. Presidential Search Committee.
+
 `2025–`
 **Council member**. Environmental Studies Council.
 
